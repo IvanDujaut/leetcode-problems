@@ -1,4 +1,4 @@
-import { twoSum } from './two-sum';
+import { twoSum } from './solution';
 
 describe('twoSum', () => {
   it('encuentra los índices que suman el target', () => {
